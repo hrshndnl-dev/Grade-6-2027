@@ -1,0 +1,6 @@
+{
+  "name": "Science Quest",
+  "description": "Interactive Grade 6 Science learning game for Things Around Us (English and Sinhala medium).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
